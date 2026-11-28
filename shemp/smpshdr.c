@@ -171,6 +171,7 @@ smp_pmatches_t* smp_create_pmatches(size_t arr_len, size_t se_len) {
     return matches;
 }
 
+//necessary?
 void smp_free(smp_pmatches_t* matches) {
     if (matches->arr_len == 0) return;
     for (size_t arr_idx = 0; arr_idx < matches->arr_len; arr_idx++) {
@@ -410,14 +411,6 @@ void smp_get_shdr_files(int mode, smp_pmatches_t** matches) {
             }
         }
     }
-    //printf("INTERNAL PRINT\n");
-    //smp_nlprint_pmatches((*matches), namelist);
-
-    // printf("\t========\n\tNAMELIST\n\t========\n");
-    // for (size_t nl_idx = 0; nl_idx < ret; nl_idx++) {
-    //     printf("\t[%ld] %s\n", nl_idx, namelist[nl_idx]->d_name);
-    // }
-
     regfree(&rgx);
 }
 

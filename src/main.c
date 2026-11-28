@@ -41,23 +41,7 @@ int main(int argc, char** argv) {
                 break;
             //Test opt
             case 't':
-                //smp_error_test();
-                //smp_test_shdr();
-                //smp_test_gsf();
-                //smp_proto_get_test();
-                // smp_pmatches_t* matches;
-                // struct timeval t0, t1;
-                // unsigned int i;
-                //
-                // gettimeofday(&t0, NULL);
-                // for(i = 0; i < 1000; i++) {
-                //     smp_get_shdr_files(SMP_SHGVRT, &matches);
-                // }
-                // gettimeofday(&t1, NULL);
-                // printf("%u calls in %g\n", i, t1.tv_sec - t0.tv_sec + 1E-6 * (t1.tv_usec - t0.tv_usec));
-
                 smp_test_sources();
-
                 break;
             //Help opt
             case 'h':
@@ -73,6 +57,7 @@ int main(int argc, char** argv) {
                 break;
         }
     }
+    init_flags();
     if (flags.test) {
         int init_ret = smp_init();
 
